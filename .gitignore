@@ -1,0 +1,43 @@
+# Research artifacts (not part of the project)
+research/
+
+# Audio/video source files (large, not versioned)
+input/
+output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Node / Next.js
+node_modules/
+.next/
+.vercel/
+
+# Claude Code
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Non-project files in root (research PDFs, etc.)
+*.pdf
+EBOOK_RUBRIC_AND_OUTLINE.md
+LANDING_PAGE_SPEC.md
+MARKETING_RESEARCH_GUIDE.md
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
